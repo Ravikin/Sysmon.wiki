@@ -1,0 +1,1 @@
+1. [Mark Russinovich RSA 2017 Presentation](https://www.rsaconference.com/writable/presentations/file_upload/hta-t09-how-to-go-from-responding-to-hunting-with-sysinternals-sysmon.pdf)
